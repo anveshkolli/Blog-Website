@@ -1,0 +1,16 @@
+.banner-container {
+    border: 2px solid black;
+    position: relative;
+
+}
+
+.banner-text {
+    position: absolute;
+    color: darkgray;
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
